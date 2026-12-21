@@ -23,7 +23,7 @@ hyper-util = { version = "0.1", features = ["tokio"] }
 http-body-util = "0.1"
 bytes = "1"
 testcontainers = { version = "0.27.3", optional = true }
-testcontainers-modules = { version = "0.15.0", features = ["redis", "postgres"], optional = true }
+testcontainers-modules = { version = "0.16.0", features = ["redis", "postgres"], optional = true }
 
 [dev-dependencies]
 cargo-husky = { version = "1.5", default-features = false, features = ["user-hooks"] }
